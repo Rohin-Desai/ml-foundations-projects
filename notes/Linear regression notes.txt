@@ -1,0 +1,3 @@
+Basically linear regression is just fitting a line as best as possible to a data set. The formula for this line takes
+in variables i.e size correlating with house price. 
+
